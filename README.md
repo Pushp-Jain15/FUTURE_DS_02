@@ -174,14 +174,7 @@ Based on the analysis, the following recommendations are suggested:
 
 ## Dashboard Preview
 
-Add your dashboard screenshot here.
-
-Example:
-
-```md
-![Dashboard Screenshot](Customer_Churn_Analytics.png)
-```
-
+<img src="./Customer_Churn_Analytics_Dashboard.png" width="1000">
 ---
 
 ## Project Files Included
